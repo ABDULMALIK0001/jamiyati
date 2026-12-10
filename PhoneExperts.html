@@ -51,34 +51,17 @@ nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:non
 <div>
 <div class="chips" style="min-width: 0; display: flex; gap: 6px; overflow-x: auto">
 <label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; font-weight: 500; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; box-shadow: inset 0 0 0 1.5px #D9D4CA; cursor: pointer"><input type="checkbox" style="position: absolute; opacity: 0">الطلبات مفتوحة فقط</label>
-<span aria-hidden="true" style="flex: none; width: 1px; height: 28px; align-self: center; background: #dcdcdc"></span>
-<div role="radiogroup" aria-label="المجال" style="flex: none; display: flex; gap: 6px">
 
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #E9ECF4; color: #1E2A5A; font-weight: 600; box-shadow: inset 0 0 0 1.5px #1E2A5A"><input type="radio" name="field" checked="true" style="position: absolute; opacity: 0">الكل</label>
-
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; font-weight: 500; box-shadow: inset 0 0 0 1.5px #D9D4CA"><input type="radio" name="field" checked="false" style="position: absolute; opacity: 0">حوكمة</label>
-
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; font-weight: 500; box-shadow: inset 0 0 0 1.5px #D9D4CA"><input type="radio" name="field" checked="false" style="position: absolute; opacity: 0">مالية ومحاسبة</label>
-
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; font-weight: 500; box-shadow: inset 0 0 0 1.5px #D9D4CA"><input type="radio" name="field" checked="false" style="position: absolute; opacity: 0">إدارة مشاريع</label>
-
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; font-weight: 500; box-shadow: inset 0 0 0 1.5px #D9D4CA"><input type="radio" name="field" checked="false" style="position: absolute; opacity: 0">تقنية</label>
-
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; font-weight: 500; box-shadow: inset 0 0 0 1.5px #D9D4CA"><input type="radio" name="field" checked="false" style="position: absolute; opacity: 0">تسويق وتنمية موارد</label>
-
-<label class="chip" style="position: relative; flex: none; height: 44px; padding: 0 16px; border-radius: 12px; font-size: 15px; display: inline-flex; align-items: center; background: #ffffff; color: #1B1F2E; font-weight: 500; box-shadow: inset 0 0 0 1.5px #D9D4CA"><input type="radio" name="field" checked="false" style="position: absolute; opacity: 0">قانون</label>
-
-</div>
 </div>
 </div>
 </div>
 
 <section style="padding: 24px 16px 44px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 15px; color: #55524C">3 خبراء</p>
+<p data-count style="margin: 0; font-size: 15px; color: #55524C">3 خبراء</p>
 <ul class="grid" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px">
 
 <li style="display: flex">
-<a class="card" href="PhoneExpert.html" style="flex: 1; text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #E4E1DA, 0 2px 6px rgb(0 0 0 / 4%)">
+<a class="card" href="PhoneExpert.html" data-paused="none" style="flex: 1; text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #E4E1DA, 0 2px 6px rgb(0 0 0 / 4%)">
 <span style="display: flex; align-items: center; gap: 12px">
 <span aria-hidden="true" data-photo="sara" style="width: 56px; height: 56px; flex: none; border-radius: 999px; background: #E9ECF4; color: #1E2A5A; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center; overflow: hidden"><img src="assets/experts/sara.jpg" alt="" style="width: 100%; height: 100%; border-radius: inherit; object-fit: cover; display: block"></span>
 <span style="display: flex; flex-direction: column; line-height: 1.45; min-width: 0"><b style="font-size: 18px">سارة العتيبي</b><span style="font-size: 14px; color: #55524C">مستشارة حوكمة</span></span>
@@ -94,7 +77,7 @@ nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:non
 </li>
 
 <li style="display: flex">
-<a class="card" href="#" style="flex: 1; text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #E4E1DA, 0 2px 6px rgb(0 0 0 / 4%)">
+<a class="card" href="#" data-paused="none" style="flex: 1; text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #E4E1DA, 0 2px 6px rgb(0 0 0 / 4%)">
 <span style="display: flex; align-items: center; gap: 12px">
 <span aria-hidden="true" data-photo="khalid" style="width: 56px; height: 56px; flex: none; border-radius: 999px; background: #E9ECF4; color: #1E2A5A; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center; overflow: hidden"><img src="assets/experts/khalid.jpg" alt="" style="width: 100%; height: 100%; border-radius: inherit; object-fit: cover; display: block"></span>
 <span style="display: flex; flex-direction: column; line-height: 1.45; min-width: 0"><b style="font-size: 18px">خالد الشهري</b><span style="font-size: 14px; color: #55524C">محاسب قانوني</span></span>
@@ -104,13 +87,13 @@ nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:non
 <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #1B1F2E"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#55524C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"></rect><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"></path></svg>9 سنوات خبرة</span>
 </span>
 <span style="font-size: 15px; color: #1B1F2E; line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">أراجع القوائم المالية للجمعيات، وأدرّب فرقها على إعداد الميزانية والتقارير الدورية.</span>
-<span style="font-size: 14px; color: #55524C">الخدمات: استشارة، عمل محدد</span>
+<span style="font-size: 14px; color: #55524C">الخدمات: استشارة، عمل محدد، تطوع</span>
 <span style="display: none; margin-top: auto; padding-top: 12px; border-top: 1px solid #ECE8E0"><span style="padding: 2px 10px; border-radius: 999px; background: #F3F1EC; color: #55524C; font-size: 13px; font-weight: 600">الطلبات متوقفة</span></span>
 </a>
 </li>
 
 <li style="display: flex">
-<a class="card" href="#" style="flex: 1; text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #E4E1DA, 0 2px 6px rgb(0 0 0 / 4%)">
+<a class="card" href="#" data-paused="none" style="flex: 1; text-decoration: none; display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #E4E1DA, 0 2px 6px rgb(0 0 0 / 4%)">
 <span style="display: flex; align-items: center; gap: 12px">
 <span aria-hidden="true" data-photo="fahd" style="width: 56px; height: 56px; flex: none; border-radius: 999px; background: #E9ECF4; color: #1E2A5A; font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center; overflow: hidden"><img src="assets/experts/fahd.jpg" alt="" style="width: 100%; height: 100%; border-radius: inherit; object-fit: cover; display: block"></span>
 <span style="display: flex; flex-direction: column; line-height: 1.45; min-width: 0"><b style="font-size: 18px">فهد الدوسري</b><span style="font-size: 14px; color: #55524C">مستشار تقنية</span></span>
@@ -121,7 +104,7 @@ nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:non
 </span>
 <span style="font-size: 15px; color: #1B1F2E; line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden">أساعد الجمعيات في اختيار أنظمتها الرقمية، وبناء مواقعها بتكلفة مناسبة.</span>
 <span style="font-size: 14px; color: #55524C">الخدمات: عمل محدد، تطوع</span>
-<span style="display: flex; margin-top: auto; padding-top: 12px; border-top: 1px solid #ECE8E0"><span style="padding: 2px 10px; border-radius: 999px; background: #F3F1EC; color: #55524C; font-size: 13px; font-weight: 600">الطلبات متوقفة</span></span>
+<span style="display: none; margin-top: auto; padding-top: 12px; border-top: 1px solid #ECE8E0"><span style="padding: 2px 10px; border-radius: 999px; background: #F3F1EC; color: #55524C; font-size: 13px; font-weight: 600">الطلبات متوقفة</span></span>
 </a>
 </li>
 
