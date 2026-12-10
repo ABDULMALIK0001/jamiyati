@@ -19,3 +19,4 @@ body.demo-list{margin:0;background:#FBFAF7;color:#1B1F2E;font-family:'Handicraft
 .demo-list li:first-child{border-top:0}
 .demo-list li span{flex:1}
 .demo-list a{color:#1E2A5A;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.demo-toast{position:fixed;z-index:1001;bottom:24px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);font-family:'Handicrafts Year','IBM Plex Sans Arabic',system-ui,sans-serif}
